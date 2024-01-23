@@ -1,3 +1,4 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-24ddc0f5d75046c5622901739e7c5dd533143b0c8e959d652212380cedb1ea36.svg)](https://classroom.github.com/a/uJZFD8fy)
 # Lab 2: Inheritance & Polymorphism
 
 In this lab you'll practice working with inheritance and polymorphism. Through creating different types of a game element 'Monster'. 
