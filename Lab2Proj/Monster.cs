@@ -13,15 +13,15 @@ namespace Lab2Proj
         public string Name { get { return name; } 
             set { name = value; }
         }
-        
 
+        
         public virtual void Draw()
         {
             DrawMonster();
             DrawShadow();
         }
 
-        public void DrawMonster(string prefix="", string sufix = "")
+        public virtual void DrawMonster(string prefix="", string sufix = "")
         {
             Console.WriteLine(prefix + "  \\     /" + sufix);
             Console.WriteLine(prefix + "   .---." + sufix);
@@ -35,15 +35,20 @@ namespace Lab2Proj
             Console.WriteLine(" ===========");
         }
 
-        //  overrid the ToString method inherited from the 'Object' parent
-        //  so that it would return the header message that looks like this:
+            //  overrid the ToString method inherited from the 'Object' parent
+            //  so that it would return the header message that looks like this:
 
-        /*
-        ''''''''''''''''''''''''''''''''''''''''''''''''''
-        <Name of the monster> 
-        ''''''''''''''''''''''''''''''''''''''''''''''''''
-        */
+            /*
+            ''''''''''''''''''''''''''''''''''''''''''''''''''
+            <Name of the monster> 
+            ''''''''''''''''''''''''''''''''''''''''''''''''''
+            */
+            public override string ToString()
+            {
+                return "''''''''''''''''''''''''''''''''''''''''''''''''''\n" +
+                        $"{Name} \n" +
+                        "''''''''''''''''''''''''''''''''''''''''''''''''''";
+            }
 
-
-    }
+        }
 }

@@ -27,7 +27,7 @@ namespace Lab2Proj
             confused.Name = "Confiused Mon";
             Console.WriteLine(confused.ToString());
             confused.Draw();
-
+            Console.ReadKey();
         }
 
     }
